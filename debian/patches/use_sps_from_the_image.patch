@@ -51,8 +51,8 @@ Index: libde265/libde265/motion.cc
 ===================================================================
 --- libde265.orig/libde265/motion.cc
 +++ libde265/libde265/motion.cc
-@@ -290,7 +290,7 @@ void generate_inter_prediction_samples(b
-   int    stride[3];
+@@ -450,7 +450,7 @@ void generate_inter_prediction_samples(b
+   const int yP = yC+yB;
  
    const pic_parameter_set* pps = shdr->pps.get();
 -  const seq_parameter_set* sps = pps->sps.get();
