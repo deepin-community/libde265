@@ -6,6 +6,7 @@ Uploaders:
  Alessio Treglia <alessio@debian.org>,
  Joachim Bauch <fancycode@debian.org>
 Build-Depends:
+ cmake,
  debhelper-compat (= 13),
  qtbase5-dev | libqt4-dev,
  libsdl2-dev,
@@ -14,7 +15,7 @@ Build-Depends:
  libxext-dev,
  pkgconf
 Rules-Requires-Root: no
-Standards-Version: 4.7.2
+Standards-Version: 4.7.4
 Homepage: https://github.com/strukturag/libde265
 Vcs-Git: https://salsa.debian.org/multimedia-team/libde265.git
 Vcs-Browser: https://salsa.debian.org/multimedia-team/libde265

@@ -1,8 +1,57 @@
-libde265 (1.0.16-1deepin1) unstable; urgency=medium
+libde265 (1.1.3-0+deb13u1) trixie-security; urgency=medium
 
-  * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
+  * Release 1.1.3 via trixie-security, addresses
+    GHSA-xp3h-6f5r-8cxp and GHSA-mm7m-v26f-wf8x
 
- -- tunaichao <tunaichao@uniontech.com>  Mon, 21 Sep 2026 15:14:34 +0800
+ -- Moritz Mühlenhoff <jmm@debian.org>  Tue, 01 Dec 2026 23:02:53 +0100
+
+libde265 (1.1.3-1) unstable; urgency=medium
+
+  * New upstream version 1.1.3
+  * Update patches for new upstream version.
+
+ -- Joachim Bauch <fancycode@debian.org>  Fri, 18 Sep 2026 14:46:47 +0200
+
+libde265 (1.1.2-1) unstable; urgency=medium
+
+  * New upstream version 1.1.2
+  * Fixes heap use-after-free and double free in multi-threaded (WPP)
+    decoding. See upstream commits eb34678, 7803c6e and ce8d65c
+    (GHSA-xp3h-6f5r-8cxp).
+  * Fixes heap use-after-free after de265_reset().
+    See upstream commit 07bc500 (GHSA-mm7m-v26f-wf8x).
+
+ -- Joachim Bauch <fancycode@debian.org>  Thu, 03 Sep 2026 10:13:54 +0200
+
+libde265 (1.1.1-1) unstable; urgency=medium
+
+  * New upstream version 1.1.1
+  * Fixes CVE-2026-54240, CVE-2026-54241
+  * Unpackaged upstream version 1.0.19 fixes the following CVEs:
+    CVE-2024-38949, CVE-2024-38950 (Closes: #1074416), CVE-2026-45382,
+    CVE-2026-45383
+  * Unpackaged upstream version 1.1.0 fixes the following CVEs:
+    CVE-2026-49295, CVE-2026-49337, CVE-2026-49346
+    (Closes: #1140431)
+  * d/control: Bump "Standards-Version" to 4.7.4
+  * d/copyright: Update for moved files.
+  * Update symbols for new upstream version.
+
+ -- Joachim Bauch <fancycode@debian.org>  Wed, 01 Jul 2026 09:27:06 +0200
+
+libde265 (1.0.18-1) unstable; urgency=medium
+
+  * New upstream version 1.0.18
+  * Unpackaged upstream version 1.0.17 fixes the following CVEs:
+    CVE-2025-61147 (Closes: #1129257), CVE-2026-33164 (Closes: #1131469),
+    CVE-2026-33165 (Closes: #1131468)
+  * Update patches for new upstream version.
+  * Migrate to cmake build system.
+  * d/copyright: Update for new version and add missing entries.
+  * Ignore more internal std:: and C++ symbols.
+  * d/control: Bump "Standards-Version" to 4.7.3
+
+ -- Joachim Bauch <fancycode@debian.org>  Thu, 02 Apr 2026 21:46:51 +0200
 
 libde265 (1.0.16-1) unstable; urgency=medium
 
